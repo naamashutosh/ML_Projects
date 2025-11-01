@@ -1,0 +1,27 @@
+Metric,Value
+Accuracy,0.9533
+Sensitivity (Cancer),0.9612
+Specificity (Cancer),0.9458
+Precision (Cancer),0.9442
+Recall (Cancer),0.9612
+F1 score (Cancer),0.9526
+Sensitivity (Non-Cancer),0.9458
+Specificity (Non-Cancer),0.9612
+Precision (Non-Cancer),0.9624
+Recall (Non-Cancer),0.9458
+F1 score (Non-Cancer),0.9540
+Mean Accuracy (both classes),0.9533
+Std Accuracy (both classes),0.0000
+Mean Sensitivity (both classes),0.9535
+Std Sensitivity (both classes),0.0077
+Mean Specificity (both classes),0.9535
+Std Specificity (both classes),0.0077
+Mean F1 (both classes),0.9533
+Std F1 (both classes),0.0007
+Cohen’s Kappa,0.9067
+Precision (macro),0.9533
+Recall (macro),0.9535
+F1 (macro),0.9533
+Precision (weighted),0.9535
+Recall (weighted),0.9533
+F1 (weighted),0.9533
